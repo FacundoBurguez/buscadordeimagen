@@ -1,0 +1,23 @@
+/* Mantener el footer al final */
+main {
+  min-height: calc(100vh - 160px);
+}
+
+
+/* Imagen recortada uniforme en las cards */
+.card-img-top {
+  object-fit: cover;
+  width: 100%;
+  height: 200px;
+}
+
+
+/* Truncar descripción a ~6 líneas para no “romper” el grid */
+.line-clamp-6 {
+  display: -webkit-box;
+  -webkit-line-clamp: 6;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+
